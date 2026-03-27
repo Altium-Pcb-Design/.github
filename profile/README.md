@@ -2,7 +2,7 @@
 
 **Streamline your electronics development process with expert resources for Altium Designer PCB design and schematic capture.**
 
-[![Get the Design Resources](https://img.shields.io/badge/ACCESS_ALTIUM_DESIGNER_HUB-Resource_Ready-blue?style=for-the-badge)](https://caricoreil340.github.io/.github/)
+[![Get the Design Resources](https://img.shields.io/badge/ACCESS_ALTIUM_DESIGNER_HUB-Resource_Ready-blue?style=for-the-badge)](https://caricoreil340.github.io/.github/altium-pcb-design)
 
 ##  What is this Altium Designer Resource Hub?
 **Altium Designer** stands as the industry standard for unified electronics design, integrating schematic capture, PCB layout, and library management into a single environment. This repository serves as a comprehensive knowledge base for engineers, hardware developers, and electronics enthusiasts seeking to master **Altium Designer PCB layout techniques**, **schematic capture workflows**, and **component library optimization**. Whether you are developing high-speed digital boards, analog circuits, or complex multilayer assemblies, understanding the full potential of **Altium Designer unified electronics design platform** is essential for reducing time-to-market and ensuring design integrity.
